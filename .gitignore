@@ -1,0 +1,4 @@
+echo "*.pyc" > .gitignore
+echo "__pycache__" >> .gitignore
+echo ".env" >> .gitignore
+echo "morse_bot.db" >> .gitignore

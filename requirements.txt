@@ -1,0 +1,4 @@
+# requirements.txt
+aiogram==3.*
+aiohttp==3.*
+environs==9.*
